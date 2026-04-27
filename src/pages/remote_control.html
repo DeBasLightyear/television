@@ -1,0 +1,51 @@
+<html>
+
+<head>
+    <title>Afstandsbediening</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+        }
+
+        button {
+            padding: 20px 40px;
+            font-size: 18px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <form method="POST" action="/open/NPO1">
+            <button type="submit">NPO1</button>
+        </form>
+        <form method="POST" action="/open/NPO2">
+            <button type="submit">NPO2</button>
+        </form>
+        <form method="POST" action="/open/NPO3">
+            <button type="submit">NPO3</button>
+        </form>
+    </div>
+</body>
+
+</html>
